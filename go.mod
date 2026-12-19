@@ -1,6 +1,6 @@
 module github.com/orkarstoft/dns-updater
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/digitalocean/godo v1.254.0
